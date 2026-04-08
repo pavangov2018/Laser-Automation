@@ -1,0 +1,47 @@
+{
+  "ffmpegPath": "C:\\Program Files\\BlueStacks_nxt\\ffmpeg.exe",
+  "sampleFolder": "C:\\Users\\ADMIN\\Desktop\\Laser Automation\\testing samples",
+  "outputFolder": "C:\\Users\\ADMIN\\Desktop\\Laser Automation\\output",
+  "tempFolder": "C:\\Users\\ADMIN\\Desktop\\Laser Automation\\temp",
+  "analysisFps": 1,
+  "shiftResetTime": "20:00:00",
+  "idleStopSeconds": 120,
+  "unknownPersonThreshold": 2,
+  "motionThresholds": {
+    "machineRunning": 11.0,
+    "operatorActive": 13.5,
+    "loadingMotion": 17.5,
+    "bedStateChange": 4.0,
+    "sheetPresenceVariance": 520.0,
+    "blobPixelThreshold": 28.0,
+    "blobCellThreshold": 3,
+    "runningConfirmSeconds": 3,
+    "loadingConfirmSeconds": 2
+  },
+  "zones": {
+    "machineZone": {
+      "x": 0.18,
+      "y": 0.18,
+      "width": 0.68,
+      "height": 0.56
+    },
+    "bedZone": {
+      "x": 0.25,
+      "y": 0.28,
+      "width": 0.48,
+      "height": 0.28
+    },
+    "frontZone": {
+      "x": 0.12,
+      "y": 0.60,
+      "width": 0.48,
+      "height": 0.32
+    },
+    "controlZone": {
+      "x": 0.70,
+      "y": 0.24,
+      "width": 0.22,
+      "height": 0.36
+    }
+  }
+}

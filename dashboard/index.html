@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laser Productivity Monitor</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Laser CCTV Prototype</p>
+        <h1>Live-ready local dashboard</h1>
+        <p class="summary">This local prototype analyzes the sample folder first, then we can replace it with the DVR stream later without changing the business rules.</p>
+      </div>
+      <button id="refreshButton" class="refresh">Refresh Analysis</button>
+    </section>
+
+    <section class="cards" id="summaryCards"></section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Configured Rules</h2>
+      </div>
+      <div id="rules"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Video Summary</h2>
+      </div>
+      <div id="videos" class="video-grid"></div>
+    </section>
+  </main>
+
+  <template id="videoTemplate">
+    <article class="video-card">
+      <div class="video-top">
+        <div>
+          <h3 class="video-title"></h3>
+          <p class="video-path"></p>
+        </div>
+        <span class="status-pill"></span>
+      </div>
+      <div class="metrics"></div>
+      <div class="events-block">
+        <h4>Detected Events</h4>
+        <div class="events"></div>
+      </div>
+    </article>
+  </template>
+
+  <script src="/app.js"></script>
+</body>
+</html>
